@@ -39,7 +39,7 @@ O projeto conecta-se diretamente à **ODS 4 (Educação de Qualidade)** da ONU, 
 - **Modularidade:** código dividido em funções de responsabilidade única [`src/mathbox.cpp`](./src/mathbox.cpp/).
 - **Filtragem e Calibração:** média de 10 leituras analógicas, conversão de luminosidade para porcentagem (`0–100%`), *debounce* por `millis()` no botão e na chave, e confirmação de sinal no PIR.
 - **Temporização não bloqueante:** uso de `millis()` no lugar de `delay()` longos, mantendo a comunicação Bluetooth responsiva.
-- **Gamificação:** modo multijogador (1 a 4), feedback imediato, progresso visual em PWM, adaptação por luminosidade e ranking com empates.
+- **Gamificação:** modo multijogador (1 a 4), feedback imediato, progresso visual em PWM, adaptação por luminosidade e ranking.
 
 ---
 
