@@ -11,7 +11,7 @@ O projeto conecta-se diretamente à **ODS 4 (Educação de Qualidade)** da ONU, 
 ---
 
 ## Vídeos e Simulação
-- **Pitch:** [---]
+- **Pitch:** https://drive.google.com/file/d/1-GB-WGDH0wOjTdV7cMR-j46J8J3Lx-HW/view?usp=sharing
 - **Demonstração Esquemática:** https://drive.google.com/file/d/1a6KZrANBuLvDIJ1vd8LEhnGEVrkanU4i/view?usp=sharing
 - **Circuito no Tinkercad:** https://www.tinkercad.com/things/37mPHl8RGrA-mathbox?sharecode=l49txaGXjIMeH88gvocmSIToXhEc9EbOXhmIzmMaU7Q
 
