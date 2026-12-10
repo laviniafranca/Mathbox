@@ -4,9 +4,9 @@
 > Pontifícia Universidade Católica de Minas Gerais (PUC Minas) — Ciência da Computação | TI I Programação (2026/2)
 
 ## Sobre o Projeto e ODS 4
-O **MathBox** é um mini game físico de cálculo mental desenvolvido em Arduino Uno para estimular o aprendizado de matemática de forma lúdica, tátil e competitiva (1 a 4 jogadores, 5 rodadas por turno e ranking final com tratamento de empates).
+O **MathBox** é um mini game físico de cálculo mental desenvolvido em Arduino Uno para estimular o aprendizado de matemática de forma lúdica, tátil e competitiva (1 a 4 jogadores, 5 rodadas por turno e ranking final).
 
-O projeto conecta-se diretamente à **ODS 4 (Educação de Qualidade)** da ONU, oferecendo uma ferramenta de reforço escolar de baixo custo que transforma o treino de soma e subtração em uma experiência interativa para estudantes e professores.
+O projeto conecta-se diretamente à **ODS 4 (Educação de Qualidade)** da ONU, oferecendo uma ferramenta de reforço escolar esquemática de baixo custo que transforma o treino de soma e subtração em uma experiência interativa para estudantes e professores.
 
 ---
 
