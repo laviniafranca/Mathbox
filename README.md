@@ -13,7 +13,7 @@ O projeto conecta-se diretamente à **ODS 4 (Educação de Qualidade)** da ONU, 
 ## Vídeos e Simulação
 - **Pitch:** [---]
 - **Demonstração do Protótipo:** [---]
-- **Circuito no Tinkercad:** [---]
+- **Circuito no Tinkercad:** https://www.tinkercad.com/things/37mPHl8RGrA/editel?returnTo=%2Fdashboard%2Fdesigns%2Fcircuits&sharecode=VnQF58FVTb9NNAXZavLtdktlj9SYlMs3Wm5dQ70q77w&sharecode=VnQF58FVTb9NNAXZavLtdktlj9SYlMs3Wm5dQ70q77w
 
 ---
 
@@ -46,7 +46,7 @@ O projeto conecta-se diretamente à **ODS 4 (Educação de Qualidade)** da ONU, 
 ## Estrutura do Repositório
 - [`src/`](./src/) — Código-fonte Arduino (`.cpp`) comentado.
 - [`docs/`](./docs/) — Relatório final, slides da apresentação, proposta de MVP e algoritmo (PDFs).
-- [`hardware/`](./harware/) — Esquemático do Tinkercad e simulação.
+- [`hardware/`](./hardware/) — Esquemático do Tinkercad e simulação.
 
 ---
 
