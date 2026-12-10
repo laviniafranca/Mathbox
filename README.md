@@ -1,4 +1,3 @@
-```markdown
 # MathBox — Mini Game de Matemática em Arduino
 
 > **Trabalho Final (P4) — Projeto Integrador**  
@@ -52,7 +51,7 @@ O projeto conecta-se diretamente à **ODS 4 (Educação de Qualidade)** da ONU, 
 ---
 
 ## Equipe
-- [Álvaro Marinho da Silva Oliveira]
-- [João Pedro Dias Nascimento Silva]
-- [Júlia Camilo Neves]
-- [Lavínia França da Silva]
+- Álvaro Marinho da Silva Oliveira
+- João Pedro Dias Nascimento Silva
+- Júlia Camilo Neves
+- Lavínia França da Silva
