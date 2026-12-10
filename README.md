@@ -44,9 +44,9 @@ O projeto conecta-se diretamente à **ODS 4 (Educação de Qualidade)** da ONU, 
 ---
 
 ## Estrutura do Repositório
-- `src/` — Código-fonte Arduino (`.cpp`) comentado.
-- `docs/` — Relatório final, slides da apresentação, proposta de MVP e algoritmo (PDFs).
-- `hardware/` — Esquemático do Tinkercad e fotos do protótipo físico.
+- [`src/`](./src/) — Código-fonte Arduino (`.cpp`) comentado.
+- [`docs/`](./docs/) — Relatório final, slides da apresentação, proposta de MVP e algoritmo (PDFs).
+- [`hardware/`](./harware/) — Esquemático do Tinkercad e fotos do protótipo físico.
 
 ---
 
